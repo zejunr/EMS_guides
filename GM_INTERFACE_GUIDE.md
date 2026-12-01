@@ -35,7 +35,7 @@ session on an already configured server.
 
 Open the supplied `/admin` address and sign in with your GM credentials.
 If you received an account invitation, complete registration through that
-invitation first. The separate `/platform-admin` website manages GM accounts.
+invitation first.
 
 | Control or panel | Operation |
 |---|---|
